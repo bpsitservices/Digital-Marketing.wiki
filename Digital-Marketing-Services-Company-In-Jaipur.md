@@ -1,0 +1,16 @@
+Marketing is not only about pitching to customers and selling your products, but it also about how well you can communicate with individuals as well. It's understanding the needs of the customers and catering to them what they want. It's all about building trust from the customers and not only asking them to buy their products. Digital Marketing is also the same like
+traditional marketing but as the word suggests 'digital' it's promoting the products and services digitally on search engines, webpages, social media platforms, emails, mobile apps, and more. 
+
+With the help of the digital landscape, you can build your brand awareness amongst the public, set yourself as an industry expert, and can take your business to the point where customers are more i.e online platforms.
+It's nothing but just a promotion of your products and services over electronic platforms. There are many skills required to be a successful digital marketer, a person who is responsible to use digital platforms to build and promote a brand, but some of the soft skills that are coming right from the Invention of Digital Marketing is still the same and has not changed like communication, curiosity, and empathy.
+
+The Essential Digital Marketing skills you need to be a Digital Marketer 
+In Australia, where marketing teams are smaller and roles are very general, the role of a digital marketer is increasing very popular and the businesses have recognized the value of digital marketing.
+To be a successful digital marketer is not easy. You need to have some basic skills like communication, interactions, and some advanced skills to be a digital marketer. Some advanced skills areas
+1.	Data analysis - This is the most important skill a digital marketer should have. It refers to the functional techniques and modern software to collect information regarding what customers demand to shop on online platforms.
+2.	Writing and editing skills - The most important thing in digital marketing is writing good content for products and services to attract customers. A digital marketer who wants to target the customers must have the skills to write and edit.
+3.	SEO and sem skills - A good written blog or article will go to waste if the digital marketer does not use the SEO and SEM functions properly. Good knowledge of the SEO and SEM functions will lead to a stronger marketing strategy.
+4.	Email marketing skill - Even email marketing is considered to be an old marketing technique, it is still very useful to make contact between a digital marketer and customers. To run a smooth business online, a digital marketer should have a perfect knowledge of tools, metrics, and strategies for email marketing.
+5.	CRM skills - Customer management skills involve different techniques through which you can monitor and maximize customer experience. By understanding customer needs and wants a digital marketer can connect with customers properly to improve the business.
+
+Many digital marketers in Australia are applying all these [digital marketing](https://www.bpsitservices.com/digital-marketing.php) skills to run their brand and product successfully on various online platforms.
